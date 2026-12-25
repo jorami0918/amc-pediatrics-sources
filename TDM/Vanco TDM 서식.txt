@@ -1,0 +1,45 @@
+<Vancomycin TDM>
+
+GA 39+0 wks, PMA 42+3 wks, PNA 24d / M, Bwt 4540 g, Scr 0.32 mg/dL
+
+1.Dosing history: 
+     Vancomycin IV  43 mg (=10mg/kg)   q 8 hr (10/25 10:00 ~ )
+                                  43 mg (=10mg/kg)   q 6 hr (10/26 10:00 ~ )
+                                  50 mg                          q 6 hr (10/26 16:00 ~ )
+                                                     
+                        
+2.Drug concentration 
+     Trough level: 5.9 mg/L  (10/26 10:00, 투약 직전) 
+                              9.4 mg/L  (10/28 09:37, 투약 30분전) 
+
+
+3.PK parameters 
+     Vd : 0.66 L/kg 
+     T1/2 : 3.63 hr 
+
+
+4.Interpretation
+   현 용법 지속 시 AUC 354 hr＊mg/L ( blood level : 8.8 - 22.5 mg/L )로 target range 보다 낮습니다.
+
+   (target AUC range: 400 ~ 600hr＊mg/L)
+
+
+5.Recommendation 
+    Vancomycin IV 60 mg q 6 hr 로 증량 추천드립니다.
+
+   10/31 (목) trough level f/u 하시기 바랍니다.
+
+
+
+
+감사합니다.
+
+김주은/박근미 약사 배상  
+
+
+
+* 예상 trough level
+60 mg                                   q 6 hr / AUC 425 / trough-peak 10.5 - 27.0
+68 mg  (=15mg/kg)           q 6 hr / AUC 482 / trough-peak 11.9 - 30.6
+70 mg                                   q 6 hr / AUC 496 / trough-peak 12.3 - 31.5
+

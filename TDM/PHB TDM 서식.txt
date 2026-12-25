@@ -1,0 +1,109 @@
+ <Phenobarbital TDM>
+
+GA 37+1 wks (2024-08-02), PMA 58+0 wks, PNA 4m / F, Bwt 6540 g, Scr 0.17 mg/dL
+
+1. Dosing history
+    Phenobarbital IV   71.8 mg (=20 mg/kg)  loading (08/06 10:00)
+                                        7.18 mg (=2 mg/kg)  q 12 hr (08/06 22:00~)
+                                        9 mg                              q 12 hr (08/07 22:00~)
+                                        Hold
+                                        9 mg                              q 12 hr (08/14 21:00~)
+                                      13 mg                              q 12 hr (08/19 21:00~)
+                                         1 dose skip
+                                         8 mg                             q 12 hr (08/30 10:00~)
+                                      12 mg                              q 12 hr (09/03 00:00~)
+                                      15 mg                              q 12 hr (09/10 00:00~)
+    Phenobarbital PO   20 mg                             q 12 hr (09/11 12:00~)
+    Phenobarbital IV    43.1 mg (=10 mg/kg) half loading (09/13 10:10)
+                                      18 mg                              q 12 hr (09/13 22:00~)
+    Phenobarbital PO   24 mg                             q 12 hr (09/24 10:00~)
+    Phenobarbital PO   37.5 mg                         q 12 hr (09/27 22:00~)
+    Phenobarbital IV   100 mg (=20 mg/kg)  loading (09/28 02:00)
+                                       25 mg (=5 mg/kg)       1 dose (09/28 04:40)
+                                       10 mg (=2 mg/kg)       q 12 hr (09/28 11:00~)
+                                      50 mg (=10 mg/kg) half loading (09/30 23:00)
+                                       15 mg                             q 12 hr (10/01 11:00~)
+                                      50 mg (=10 mg/kg) half loading (10/01 23:00)
+                                       20 mg                             q 12 hr (10/02 11:00~)
+                                       40 mg                             q 12 hr (10/02 23:00~)
+                                       50 mg                             q 12 hr (10/04 23:00~)
+                                       60 mg                             q 12 hr (10/07 23:00~)
+                                       40 mg                             q 8 hr (10/09 02:00~)
+                                       1 dose skip
+                                       30 mg                             q 8 hr (10/11 02:00~)
+    Phenobarbital IV    15 mg + PO  30mg       q 8 hr (10/17 18:00~)
+    Phenobarbital PO  30mg                               q 8 hr (10/18 21:00~)
+    Phenobarbital IV    30mg                               q 8 hr (11/13 00:00~)
+                                      35mg                               q 8 hr (11/19 00:00~)
+    Phenobarbital PO  37.5mg                           q 8 hr (12/16 16:00~)
+                                      45mg                               q 8 hr (12/20 00:00~)
+    Phenobarbital IV   110mg(=20mg/kg)   Loading (02/07 14:45)
+                                      45mg                             q 12 hr (02/08 05:00~)
+
+
+2. Drug concentration
+    Blood level : 17.2 mg/L (08/07 09:51, 투약 10분전) ; not in steady state        
+                            45.9 mg/L (08/12 09:58, 투약 직전) ; not in steady state 
+                            31.0 mg/L (08/14 08:40, 투약 47시간 후) ; not in steady state 
+                            20.1 mg/L (08/19 09:43, 투약 45분 지연) ; not in steady state 
+                            23.2 mg/L (08/22 09:00, 투약 직전) ; not in steady state 
+                            28.4 mg/L (08/26 09:00, 투약 60분전) ; not in steady state 
+                            38.7 mg/L (08/29 09:37, 투약 20분전)
+                            22.2 mg/L (09/02 12:06, 투약 직전)
+                            24.7 mg/L (09/05 11:35, 투약 25분전)
+                            27.0 mg/L (09/09 12:00, 투약 직전)
+                            25.0 mg/L (09/13 10:00, 투약 직전)
+                            32.0 mg/L (09/16 10:00, 투약 직전)
+                            42.4 mg/L (09/19 10:00, 투약 직전)
+                            27.6 mg/L (09/27 10:00, 투약 직전)
+                            40.9 mg/L (09/30 11:00, 투약 직전) ; not in steady state 
+                            41.9 mg/L (10/01 08:00, 투약 3시간전) ; not in steady state 
+                            42.4 mg/L (10/02 08:00, 투약 3시간전) ; not in steady state 
+                            46.1 mg/L (10/04 07:10, 투약 3시간50분전) ; not in steady state 
+                            53.5 mg/L (10/07 07:06, 투약 3시간50분전) ; not in steady state 
+                            54.8 mg/L (10/08 10:51, 투약 직전) ; not in steady state 
+                            75.4 mg/L (10/10 09:47, 투약 10분전) ; not in steady state 
+                            65.8 mg/L (10/11 09:24, 투약 30분전) ; not in steady state 
+                            71.0 mg/L (10/14 09:50, 투약 10분전)  
+                            71.4 mg/L (10/16 10:09, 투약 직전)  
+                            84.0 mg/L (10/18 09:52, 투약 직전)  
+                            82.0 mg/L (10/19 11:48, 투약 5시간전)  
+                            71.4 mg/L (10/21 14:57, 투약 2시간전) ; not in steady state 
+                            53.0 mg/L (10/24 08:34, 투약 30분전) ; not in steady state 
+                            57.5 mg/L (10/28 08:57, 투약 10분전) ; not in steady state
+                            51.8 mg/L (11/04 08:47, 투약 10분전)
+                            34.7 mg/L (11/11 07:25, 투약 30분전)
+                            40.2 mg/L (11/18 15:00, 투약 1시간전)
+                            50.2 mg/L (12/12 07:40, 투약20분전)
+                            31.8 mg/L (12/19 07:57, 투약직전)
+                            26.5 mg/L (02/08 05:00, 투약직전)
+                            35.8 mg/L (02/10 05:42, 투약직전)
+
+
+3. PK parameters
+    Vd : 0.63 L/kg (고정) ← 0.96 L/kg (고정)
+    t1/2 : IV : 31.4 hr ← 38.5 hr ← 36.2 hr ← 54.1 hr ← 48.9 hr ← 44.6 hr ← 40.7 hr ←  50.8 hr ← 36.2 hr ← 32.2 hr
+                     ← 36.5 hr ← 36 hr ← 35 hr ← 47 hr ← 60 hr ← 80.7 hr ← 48 hr ← 56 hr ← 62 hr 
+                     ← 63 hr ← 56.5 hr ← 138.2 hr ← 73 hr ← 54.2 hr ← 52.2 hr ← 71 hr ← 860 hr ← 109 hr 
+             : PO : 26.4 hr ← 23.4 hr ← 28.1 hr ← 39.9 hr ← 42.1 hr ← 34.1 hr ← 44.3 hr ← 32.5 hr
+
+
+4. Interpretation
+    현용량 유지 시 예상되는 blood level 35.6 - 51.9 mg/L 로 therapeutic range에 해당합니다.
+
+    (Therapeutic range : 15 - 40 mg/L)
+    (Refractory status epilepticus target range : 15 - 100 mg/L)
+
+
+5. Recommendation
+     Phenobarbital IV  현용량 유지 추천드립니다.
+
+     다음주 2/17(월) 또는 추가 Loading 시 level f/u 하시기 바랍니다.
+ 
+
+
+감사합니다.
+ 
+김주은/박근미 약사 배상
+
+ 
